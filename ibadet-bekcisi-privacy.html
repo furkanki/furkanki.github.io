@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gizlilik Politikası &amp; Privacy Policy — İbadet Bekçisi (Worship Guardian)</title>
+    <style>
+        :root {
+            --bg: #0b1120;
+            --surface: #111827;
+            --border: #1f2937;
+            --text: #f3f4f6;
+            --muted: #9ca3af;
+            --accent: #38bdf8;
+            --green: #10b981;
+            --gold: #d4af37;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 32px 20px;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 32px;
+        }
+        .top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+        .back { font-size: 14px; }
+        .lang-switch { display: flex; gap: 8px; }
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        .lang-btn:hover {
+            border-color: var(--accent);
+            text-decoration: none;
+        }
+        h1 { font-size: 24px; color: var(--gold); margin-bottom: 6px; }
+        .date {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.14);
+            color: var(--green);
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        h2 {
+            font-size: 17px;
+            color: var(--accent);
+            margin: 22px 0 8px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid var(--border);
+        }
+        p, li { color: #d1d5db; font-size: 14px; margin-bottom: 10px; }
+        ul { padding-left: 20px; }
+        strong { color: var(--text); }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        hr { border: 0; border-top: 1px solid var(--border); margin: 36px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <a class="back" href="index.html">&larr; Ana Sayfa / Home</a>
+            <div class="lang-switch">
+                <a href="#turkish" class="lang-btn">TR Türkçe</a>
+                <a href="#english" class="lang-btn">EN English</a>
+            </div>
+        </div>
+
+        <section id="turkish">
+            <h1>İbadet Bekçisi — Gizlilik Politikası</h1>
+            <span class="date">Son Güncelleme: 29 Aralık 2026</span>
+            <p><strong>İbadet Bekçisi (Worship Guardian)</strong>, geliştirici <strong>Furkan Kiraz</strong> tarafından sunulan bir namaz vakti ve ibadet hatırlatma uygulamasıdır. Kullanıcı mahremiyetine ve kişisel veri güvenliğine en üst düzeyde saygı duyuyoruz.</p>
+
+            <h2>1. Veri Toplama ve Yerel İşleme</h2>
+            <p>Uygulamamız <strong>hiçbir kişisel verinizi toplamaz, sunuculara göndermez, satmaz veya üçüncü taraflarla paylaşmaz.</strong></p>
+            <ul>
+                <li><strong>Yaklaşık Konum Bilgisi (Coarse Location):</strong> Yalnızca cihazınızda yerel olarak bulunduğunuz şehrin astronomik namaz vakitlerini ve Kâbe (kıble) yönünü hesaplamak için kullanılır. Konum bilgisi asla cihaz dışına iletilmez veya kaydedilmez. İsterseniz konum izni vermeden şehrinizi elle de seçebilirsiniz.</li>
+                <li><strong>Yerel Tercihler:</strong> Seçtiğiniz şehir, hatırlatma süreleri, ezan alarmı tercihleri ve melodi seçimleri yalnızca cihazınızın yerel hafızasında saklanır.</li>
+            </ul>
+
+            <h2>2. Kullanılan Android İzinleri ve Amaçları</h2>
+            <ul>
+                <li><strong>ACCESS_COARSE_LOCATION (Yaklaşık Konum):</strong> Şehir düzeyinde doğru namaz vakitlerini ve kıble açısını cihazda yerel olarak hesaplamak için kullanılır. Hassas GPS konumu kullanılmaz.</li>
+                <li><strong>POST_NOTIFICATIONS:</strong> Namaz vakti girdiğinde ve vakit bitmeden önce seçtiğiniz hatırlatmaları bildirim olarak göstermek için kullanılır.</li>
+                <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM:</strong> Namaz vakitlerinde ve vakit sonu uyarılarında sesli alarmların tam vaktinde çalabilmesi için kullanılır.</li>
+                <li><strong>USE_FULL_SCREEN_INTENT:</strong> Sesli alarm modunda, ekran kilitliyken alarm uyarısını göstermek için kullanılır.</li>
+                <li><strong>RECEIVE_BOOT_COMPLETED:</strong> Cihaz yeniden başlatıldığında kurulu namaz hatırlatıcılarını otomatik olarak yeniden zamanlamak için kullanılır.</li>
+            </ul>
+
+            <h2>3. Reklam ve Üçüncü Taraf Hizmetler</h2>
+            <p>İbadet Bekçisi uygulamasında <strong>reklam ağı, kullanıcı profilleme aracı veya üçüncü taraf analiz/takip SDK'sı bulunmaz.</strong></p>
+
+            <h2>4. İletişim</h2>
+            <p>Gizlilik politikamızla ilgili tüm soru ve talepleriniz için:<br />
+            <strong>E-posta:</strong> <a href="mailto:furkank160@gmail.com">furkank160@gmail.com</a></p>
+        </section>
+
+        <hr />
+
+        <section id="english">
+            <h1>Worship Guardian (İbadet Bekçisi) — Privacy Policy</h1>
+            <span class="date">Last Updated: December 29, 2026</span>
+            <p><strong>Worship Guardian (İbadet Bekçisi)</strong> is a prayer time and worship reminder application developed by <strong>Furkan Kiraz</strong>. We respect your privacy and are committed to protecting your personal data.</p>
+
+            <h2>1. Data Collection &amp; On-Device Processing</h2>
+            <p>We <strong>do not collect, store, transmit, sell, or share any personal data with external servers or third parties.</strong></p>
+            <ul>
+                <li><strong>Approximate Location (Coarse Location):</strong> Used exclusively on-device to calculate local solar prayer times and Qibla compass direction for your city. Your location never leaves your device. You may also select your city manually without granting location permission.</li>
+                <li><strong>Local Preferences:</strong> Your selected city, reminder offsets, alarm preferences, and notification sounds are stored strictly on your device.</li>
+            </ul>
+
+            <h2>2. Android Permissions &amp; Purpose</h2>
+            <ul>
+                <li><strong>ACCESS_COARSE_LOCATION:</strong> Used strictly for on-device city-level prayer time calculation and Qibla direction. Precise GPS location is not requested or used.</li>
+                <li><strong>POST_NOTIFICATIONS:</strong> Used to deliver prayer time notifications and reminders.</li>
+                <li><strong>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM:</strong> Used to trigger prayer reminders and alarms at the exact scheduled time.</li>
+                <li><strong>USE_FULL_SCREEN_INTENT:</strong> Used to display urgent alarm alerts when the screen is locked.</li>
+                <li><strong>RECEIVE_BOOT_COMPLETED:</strong> Used to reschedule your active prayer reminders automatically after a device reboot.</li>
+            </ul>
+
+            <h2>3. Third-Party Services &amp; Advertisements</h2>
+            <p>Worship Guardian contains <strong>no advertisements, no third-party tracking SDKs, and no analytics profiling.</strong></p>
+
+            <h2>4. Contact</h2>
+            <p>If you have any questions regarding this Privacy Policy, please contact us at:<br />
+            <strong>Email:</strong> <a href="mailto:furkank160@gmail.com">furkank160@gmail.com</a></p>
+        </section>
+    </div>
+</body>
+</html>
